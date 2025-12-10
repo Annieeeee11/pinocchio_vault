@@ -1,4 +1,6 @@
 # Pinocchio Vault
+[![Rust](https://img.shields.io/badge/Rust-%23000000.svg?e&logo=rust&logoColor=white)](#)
+[![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#)
 
 This is a Pinocchio program, a simple vault that lets users deposit and withdraw lamports. I learned this from Blueshift, and I'm documenting what I learned along the way.
 
